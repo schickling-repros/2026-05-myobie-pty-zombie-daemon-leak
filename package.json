@@ -1,0 +1,13 @@
+{
+  "name": "myobie-pty-zombie-daemon-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@myobie/pty": "0.9.0"
+  },
+  "trustedDependencies": [
+    "@myobie/pty",
+    "node-pty"
+  ]
+}
